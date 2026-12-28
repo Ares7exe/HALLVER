@@ -11,7 +11,7 @@ as a game version. Nothing here installs or replaces the launcher itself.
 | Build | Minecraft | Release tag | Archive |
 | --- | --- | --- | --- |
 | Horizon 26.3 · Nightly 2026-12-20 | 26.3 | `nightly-2026-12-20-c666da0` | `horizon-windows-x64.zip` |
-| Horizon 26.4 · Local build 2026-12-20 | 26.4 | `local-26-4-20241220-fdbb47cf` | `horizon-windows-x64.zip` |
+| Horizon 26.4 · Local build 2026-12-20 | 26.4 | `local-26-4-20261220-fdbb47cf` | `horizon-windows-x64.zip` |
 
 Each archive contains the Horizon game files only (`horizon-client.exe`, `horizon-ctl.exe`,
 `horizon-prepare.exe`, `horizon-server.exe`, `crates/`, `exporters/`, `mods/`, `tools/`,
