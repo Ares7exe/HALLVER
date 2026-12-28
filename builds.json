@@ -31,6 +31,14 @@
           "size": 99654573
         }
       ]
+    },
+    {
+      "tag": "nightly-2026-12-28-a397cae",
+      "minecraft": "26.4.1",
+      "title": "Horizon 26.4.1 · Nightly 2026-12-28",
+      "date": "2026-12-28",
+      "body": "Horizon build for Minecraft 26.4.1 (Nightly 2026-12-28, commit a397cae), Windows x64.\n\nMetadata entry only: no archive has been uploaded to Ares7exe/HALLVER for this build yet (files is empty). The official build stays on the launcher's signed catalog and is never replaced by this entry. When a HALLVER archive is built, upload it as a release and fill in files here.",
+      "files": []
     }
   ]
 }
