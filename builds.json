@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "repo": "Ares7exe/HALLVER",
+  "builds": [
+    {
+      "tag": "nightly-2026-12-20-c666da0",
+      "minecraft": "26.3",
+      "title": "Horizon 26.3 · Nightly 2026-12-20",
+      "date": "2026-12-20",
+      "body": "Horizon build for Minecraft 26.3 (Nightly 2026-12-20, commit c666da0), Windows x64.\n\nRuntime files only: the launcher prepares Minecraft's resources from your own copy of Minecraft Java Edition 26.3. Includes no Minecraft code, textures or sounds.",
+      "files": [
+        {
+          "name": "horizon-windows-x64.zip",
+          "url": "https://github.com/Ares7exe/HALLVER/releases/download/nightly-2026-12-20-c666da0/horizon-windows-x64.zip",
+          "sha256": "0567379ae821c7fb5b35183193394116cd97ab8ebc0d99cf6c88b6f52d669c5d",
+          "size": 100304164
+        }
+      ]
+    },
+    {
+      "tag": "local-26-4-20261220-fdbb47cf",
+      "minecraft": "26.4",
+      "title": "Horizon 26.4 · Local build 2026-12-20",
+      "date": "2026-12-20",
+      "body": "Horizon build for Minecraft 26.4 (local build 2026-12-20, commit fdbb47cf), Windows x64.\n\nRuntime files only: the launcher prepares Minecraft's resources from your own copy of Minecraft Java Edition 26.4. Includes no Minecraft code, textures or sounds.",
+      "files": [
+        {
+          "name": "horizon-windows-x64.zip",
+          "url": "https://github.com/Ares7exe/HALLVER/releases/download/local-26-4-20261220-fdbb47cf/horizon-windows-x64.zip",
+          "sha256": "fc60b50ad68f8cc34af476fd9634738a746f448a6bf4e498031c02022accc730",
+          "size": 99654573
+        }
+      ]
+    }
+  ]
+}
